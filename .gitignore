@@ -1,0 +1,4 @@
+# face dataset and trained encodings (personal biometric data)
+dataset/
+*.pickle
+__pycache__/
